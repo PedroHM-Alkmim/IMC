@@ -1,0 +1,102 @@
+/*CSS Reset*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    line-height: 70px;
+    color: #e3eee4;
+    font-display: block;
+
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: black;
+
+    margin-bottom:10px;
+    margin-top: 50px;
+    
+    font-size: 18px;
+    
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 0px;
+    padding-left: 10px;
+}
+
+div.caixas{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:40px ;
+    color: rgb(217, 223, 52) ;
+    letter-spacing: 5px;
+    border: 8px solid rgb(0, 55, 255);
+    margin-bottom:10px;
+
+    width: 40%;
+    height: 60%;
+    font-size: 50px;
+    font-weight: 9px;
+
+    
+}
+
+input{
+    background-color: rgba(195, 193, 47, 0.929);
+    border: 6px solid rgb(0, 55, 255);
+    width: 100px;
+    height: 20px;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 30px;
+    box-shadow:0 0 10px rgba(217,255,0,0.4);
+    display:block;
+    margin: 0px;
+
+}
+
+div.quadrado{
+
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:40px ;
+    color: rgb(217, 223, 52) ;
+    letter-spacing: 5px;
+    border: 8px solid rgb(0, 55, 255);
+
+    width: 40%;
+    height: 60%;
+    font-size: 50px;
+    font-weight: 900;
+    padding: 0px;
+    margin-bottom:10px;
+}
+
+p{
+
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:30px ;
+    color: rgb(217, 223, 52) ;
+    letter-spacing:2px;
+    padding: 0px;
+    margin-bottom:10px;
+    margin-top: 0px;
+    border: 8px solid rgb(0, 55, 255);
+    
+   
+}
+
+button{
+    background-color: rgba(195, 193, 47, 0.929);
+    border: 6px solid rgb(0, 55, 255);
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 30px;
+    box-shadow:0 0 10px rgba(217,255,0,0.4);
+    margin: 10px;
+    color: blue;
+    gap:10px;   
+
+}
